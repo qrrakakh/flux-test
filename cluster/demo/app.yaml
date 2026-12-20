@@ -6,7 +6,7 @@ metadata:
 spec:
   interval: 1m0s
   ref:
-    branch: master
+    tag: 6.2.3
   url: https://github.com/stefanprodan/podinfo
 
 ---
