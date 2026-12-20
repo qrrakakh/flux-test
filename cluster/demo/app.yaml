@@ -6,7 +6,7 @@ metadata:
 spec:
   interval: 1m0s
   ref:
-    tag: 6.17.0
+    tag: 7.0.0
   url: https://github.com/stefanprodan/podinfo
 
 ---
