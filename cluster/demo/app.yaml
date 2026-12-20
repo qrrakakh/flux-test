@@ -22,3 +22,4 @@ spec:
   sourceRef:
     kind: GitRepository
     name: nekia-qiita-podinfo-main
+  targetNamespace: flux-system
