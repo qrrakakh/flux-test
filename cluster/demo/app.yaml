@@ -1,12 +1,13 @@
 apiVersion: source.toolkit.fluxcd.io/v1
 kind: GitRepository
 metadata:
-  name: nekia-qiita-podinfo-main
+  name: sp-podinfo-git
   namespace: flux-system
 spec:
   interval: 1m0s
   ref:
-    tag: 7.0.0
+    #tag: 7.0.0
+    branch: master
   url: https://github.com/stefanprodan/podinfo
 
 ---
@@ -21,5 +22,5 @@ spec:
   prune: true
   sourceRef:
     kind: GitRepository
-    name: nekia-qiita-podinfo-main
+    name: sp-podinfo-git
   targetNamespace: flux-system

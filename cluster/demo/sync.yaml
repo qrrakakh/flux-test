@@ -2,7 +2,7 @@
 apiVersion: source.toolkit.fluxcd.io/v1
 kind: OCIRepository
 metadata:
-  name: podinfo
+  name: demo-podinfo-ocirepo
   namespace: flux-system
 spec:
   interval: 1m0s
@@ -14,7 +14,7 @@ spec:
 apiVersion: kustomize.toolkit.fluxcd.io/v1
 kind: Kustomization
 metadata:
-  name: podinfo
+  name: podinfo-ks
   namespace: flux-system
 spec:
   interval: 1m0s
@@ -22,5 +22,5 @@ spec:
   prune: true
   sourceRef:
     kind: OCIRepository
-    name: podinfo
+    name: demo-podinfo-ocirepo
     namespace: flux-system
